@@ -1,0 +1,3 @@
+101,medical,house,1,2,6
+102,fire,mall,1,5,10
+103,fire,mall,1,5,10
